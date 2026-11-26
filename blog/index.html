@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>文章 · Personal Knowledge OS</title><meta name="description" content="技术文章与深度记录。"><link rel="canonical" href="https://xkimi.space/blog/"><link rel="alternate" type="application/rss+xml" title="Personal Knowledge OS" href="/rss.xml"><meta property="og:type" content="website"><meta property="og:title" content="文章 · Personal Knowledge OS"><meta property="og:description" content="技术文章与深度记录。"><meta property="og:url" content="https://xkimi.space/blog/"><meta property="og:site_name" content="Personal Knowledge OS"><meta name="twitter:card" content="summary_large_image"><script>
+      (() => {
+        const stored = localStorage.getItem('pkos-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = stored ?? (prefersDark ? 'dark' : 'light');
+      })();
+    </script><link rel="stylesheet" href="/_astro/about.Bj-pTP47.css"></head> <body> <a class="skip-link" href="#main">跳到主要内容</a> <header class="site-header"> <div class="layout"> <a class="brand" href="/">Personal Knowledge OS</a> <nav class="site-nav" aria-label="主导航"> <a href="/blog" aria-current="page">文章</a> <a href="/wiki">知识</a> <a href="/projects">项目</a> <a href="/garden">花园</a> <a href="/lab">实验室</a> <a href="/tags">标签</a> <a href="/timeline">时间线</a> <a href="/search">搜索</a> </nav> <div class="header-actions"> <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深色模式"> <span aria-hidden="true">◐</span> </button> </div> </div> </header> <main id="main"> <div class="layout">  <h1>文章</h1> <p class="lede">技术文章与深度记录。</p> <ul class="entry-list"><li class="entry"><h2><a href="/blog/personal-knowledge-os">Personal Knowledge OS: 一次沉淀，处处复用</a></h2><div class="meta"><time datetime="2026-11-25T00:00:00.000Z">2026-11-25</time><span>article</span></div><p>把个人知识变成可被人和 AI 共同使用的资产：Markdown 是唯一权威来源，发布由人工审批把关。</p><div class="meta"><a class="tag" href="/tags/knowledge-os">knowledge-os</a><a class="tag" href="/tags/local-first">local-first</a></div></li></ul>  </div> </main> <footer class="site-footer"> <div class="layout"> <p>
+由 Personal Knowledge OS 构建。内容来自经过审批的公开投影。
+<a href="/rss.xml">RSS</a> · <a href="/about">关于</a> </p> </div> </footer> <script>
+      (() => {
+        const button = document.getElementById('theme-toggle');
+        if (!button) return;
+        button.addEventListener('click', () => {
+          const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = next;
+          localStorage.setItem('pkos-theme', next);
+        });
+      })();
+    </script> </body> </html>

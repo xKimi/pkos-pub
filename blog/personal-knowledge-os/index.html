@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Personal Knowledge OS: 一次沉淀，处处复用 · Personal Knowledge OS</title><meta name="description" content="把个人知识变成可被人和 AI 共同使用的资产：Markdown 是唯一权威来源，发布由人工审批把关。"><link rel="canonical" href="https://xkimi.space/blog/personal-knowledge-os"><link rel="alternate" type="application/rss+xml" title="Personal Knowledge OS" href="/rss.xml"><meta property="og:type" content="article"><meta property="og:title" content="Personal Knowledge OS: 一次沉淀，处处复用 · Personal Knowledge OS"><meta property="og:description" content="把个人知识变成可被人和 AI 共同使用的资产：Markdown 是唯一权威来源，发布由人工审批把关。"><meta property="og:url" content="https://xkimi.space/blog/personal-knowledge-os"><meta property="og:site_name" content="Personal Knowledge OS"><meta name="twitter:card" content="summary_large_image"><meta property="article:published_time" content="2026-11-25T00:00:00.000Z"><script>
+      (() => {
+        const stored = localStorage.getItem('pkos-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = stored ?? (prefersDark ? 'dark' : 'light');
+      })();
+    </script><link rel="stylesheet" href="/_astro/about.Bj-pTP47.css"></head> <body> <a class="skip-link" href="#main">跳到主要内容</a> <header class="site-header"> <div class="layout"> <a class="brand" href="/">Personal Knowledge OS</a> <nav class="site-nav" aria-label="主导航"> <a href="/blog" aria-current="page">文章</a> <a href="/wiki">知识</a> <a href="/projects">项目</a> <a href="/garden">花园</a> <a href="/lab">实验室</a> <a href="/tags">标签</a> <a href="/timeline">时间线</a> <a href="/search">搜索</a> </nav> <div class="header-actions"> <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深色模式"> <span aria-hidden="true">◐</span> </button> </div> </div> </header> <main id="main"> <div class="layout">  <article class="prose" data-pagefind-body> <h1>Personal Knowledge OS: 一次沉淀，处处复用</h1> <div class="meta"> <time datetime="2026-11-25T00:00:00.000Z">2026-11-25</time> <span>article</span> </div> <p class="lede">把个人知识变成可被人和 AI 共同使用的资产：Markdown 是唯一权威来源，发布由人工审批把关。</p> <div class="meta"> <a class="tag" href="/tags/knowledge-os"> knowledge-os </a><a class="tag" href="/tags/local-first"> local-first </a> </div> <div class="prose">  <h2 id="摘要">摘要</h2>
+<p>个人知识大多散落在笔记、书签、代码仓库和对话记录里：没有统一的知识模型，
+机器无法检索，人也难以复用。Personal Knowledge OS 把这些内容收拢成一份
+<strong>以 Markdown 为唯一权威来源</strong>的知识资产，并让 AI 能在其中检索、引用与积累经验。</p>
+<h2 id="背景">背景</h2>
+<p>写下第一篇笔记时，它只是一个文件。半年后回头找它，标题变了、路径变了、
+散落在三个工具里。于是有了第二份笔记。知识的重复不是因为人懒惰，而是因为
+<strong>缺少一个稳定的身份</strong>。</p>
+<h2 id="正文">正文</h2>
+<p>知识系统真正要解决的不是”存起来”，而是三件事：</p>
+<ol>
+<li><strong>一个稳定的身份</strong>。每条知识有 UUIDv7 标识，文件可以重命名、标题可以修改，
+引用不会失效。</li>
+<li><strong>一个权威来源</strong>。正文与元数据都在 Markdown 文件里。数据库、搜索索引、
+公开投影都是由它派生的，可以随时重建。</li>
+<li><strong>一道公开的门禁</strong>。私有内容进入公开渠道必须经过显式列举、人工审批，
+并在导出前通过敏感内容与内部链接检查。</li>
+</ol>
+<h3 id="设计取舍">设计取舍</h3>
+<ul>
+<li><strong>不做自研编辑器</strong>。Obsidian 直接编辑本地 Markdown，工具只负责校验与组织。</li>
+<li><strong>不引入数据库</strong>（v0.1）。没有服务就没有运维负担，检索留到下一阶段。</li>
+<li><strong>不预置微服务</strong>。模块化单体加插件扩展，足够覆盖个人使用规模。</li>
+</ul>
+<h2 id="结论">结论</h2>
+<p>知识飞轮是这样转起来的：采集 → 审核入库 → 被检索与引用 → 产生新经验 →
+经验经审核晋升为正式知识。每一次使用都在加固这个库。</p>
+<p>公开发布不可完全撤回——第三方缓存与 Git 历史会保留副本。
+因此审批不是形式，而是系统里唯一不可逆操作前的最后一道检查。</p>
+<h2 id="参考">参考</h2>
+<ul>
+<li><a href="/wiki/%E7%9F%A5%E8%AF%86%E5%86%85%E6%A0%B8">知识内核</a></li>
+</ul>  </div> </article>  </div> </main> <footer class="site-footer"> <div class="layout"> <p>
+由 Personal Knowledge OS 构建。内容来自经过审批的公开投影。
+<a href="/rss.xml">RSS</a> · <a href="/about">关于</a> </p> </div> </footer> <script>
+      (() => {
+        const button = document.getElementById('theme-toggle');
+        if (!button) return;
+        button.addEventListener('click', () => {
+          const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = next;
+          localStorage.setItem('pkos-theme', next);
+        });
+      })();
+    </script> </body> </html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>关于 · Personal Knowledge OS</title><meta name="description" content="关于这个站点与它的知识基础设施。"><link rel="canonical" href="https://xkimi.space/about/"><link rel="alternate" type="application/rss+xml" title="Personal Knowledge OS" href="/rss.xml"><meta property="og:type" content="website"><meta property="og:title" content="关于 · Personal Knowledge OS"><meta property="og:description" content="关于这个站点与它的知识基础设施。"><meta property="og:url" content="https://xkimi.space/about/"><meta property="og:site_name" content="Personal Knowledge OS"><meta name="twitter:card" content="summary_large_image"><script>
+      (() => {
+        const stored = localStorage.getItem('pkos-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = stored ?? (prefersDark ? 'dark' : 'light');
+      })();
+    </script><link rel="stylesheet" href="/_astro/about.Bj-pTP47.css"></head> <body> <a class="skip-link" href="#main">跳到主要内容</a> <header class="site-header"> <div class="layout"> <a class="brand" href="/">Personal Knowledge OS</a> <nav class="site-nav" aria-label="主导航"> <a href="/blog">文章</a> <a href="/wiki">知识</a> <a href="/projects">项目</a> <a href="/garden">花园</a> <a href="/lab">实验室</a> <a href="/tags">标签</a> <a href="/timeline">时间线</a> <a href="/search">搜索</a> </nav> <div class="header-actions"> <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深色模式"> <span aria-hidden="true">◐</span> </button> </div> </div> </header> <main id="main"> <div class="layout">  <h1>关于</h1> <p class="lede">
+Personal Knowledge OS — 一个连接人类知识、AI 记忆与智能工作流的个人知识基础设施。
+</p> <div class="prose"> <p>
+这个站点是知识库的一个输出端。内容来自私有知识库中经过人工审批的公开投影，
+      正文以 Markdown 保存、由 Git 提供版本历史。
+</p> <h2>设计原则</h2> <ul> <li><strong>Local-first</strong> — 核心知识能够在本地读取、编辑与备份。</li> <li><strong>Human-readable</strong> — 使用人类可读的开放格式存储。</li> <li><strong>Privacy-first</strong> — 默认私有，显式发布。</li> <li><strong>Source of Truth</strong> — Markdown 是唯一权威来源，其余皆可重建。</li> </ul> <h2>订阅</h2> <p>
+通过 <a href="/rss.xml">RSS</a> 订阅更新，或使用站内
+<a href="/search">搜索</a> 查找内容。
+</p> </div>  </div> </main> <footer class="site-footer"> <div class="layout"> <p>
+由 Personal Knowledge OS 构建。内容来自经过审批的公开投影。
+<a href="/rss.xml">RSS</a> · <a href="/about">关于</a> </p> </div> </footer> <script>
+      (() => {
+        const button = document.getElementById('theme-toggle');
+        if (!button) return;
+        button.addEventListener('click', () => {
+          const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = next;
+          localStorage.setItem('pkos-theme', next);
+        });
+      })();
+    </script> </body> </html>
